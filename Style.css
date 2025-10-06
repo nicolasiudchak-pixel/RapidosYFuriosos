@@ -1,0 +1,38 @@
+/* Estilos generales para el header */
+header {
+  background-color: #0d0d0d; /* Negro asfalto */
+  padding: 1rem 0;
+  font-family: Arial, sans-serif;
+  border-bottom: 3px solid #f29f05; /* Franja de carrera */
+  text-align: center; /* Centramos el contenido (la lista) */
+}
+
+/* Estilos para la lista principal */
+header ul {
+  list-style: none; /* Quita los puntos de la lista */
+  margin: 0;
+  padding: 0;
+}
+
+/* Estilos para los elementos de la lista */
+header li {
+  /* La clave para poner los elementos en línea */
+  display: inline-block; 
+}
+
+/* Estilos para los enlaces dentro de los elementos de la lista */
+header li a {
+  display: block; /* Para que el padding funcione en toda el área */
+  text-decoration: none; /* Quita el subrayado del enlace */
+  color: #fff; /* Texto blanco */
+  padding: 10px 20px; /* Espacio interno para el área de clic */
+  font-weight: bold;
+  text-transform: uppercase; /* Todo en mayúsculas */
+  transition: background-color 0.3s ease;
+}
+
+/* Efecto hover: lo que sucede cuando pasas el mouse por encima */
+header li a:hover {
+  background-color: #575757; /* Un gris oscuro */
+  color: #f29f05; /* El color de acento */
+}
